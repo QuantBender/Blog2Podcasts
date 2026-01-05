@@ -1,0 +1,29 @@
+# Blog to Podcast Agent - Dependencies
+
+# Web Scraping
+trafilatura>=1.6.0        # Extract main content from web pages
+requests>=2.31.0          # HTTP requests
+beautifulsoup4>=4.12.0    # HTML parsing fallback
+
+# Summarization (using Ollama for local LLM)
+ollama>=0.1.0             # Python client for Ollama
+
+# Text-to-Speech
+edge-tts>=6.1.0           # Microsoft Edge TTS (free, high quality)
+pydub>=0.25.1             # Audio manipulation
+
+# Voice Cloning from YouTube
+yt-dlp>=2023.12.0         # YouTube video/audio download
+# Voice cloning with Coqui TTS requires Python 3.9-3.11
+# For Python 3.12+, use edge-tts voices instead
+# To enable voice cloning, create a Python 3.11 venv and install:
+# pip install TTS>=0.22.0
+
+# Utilities
+python-dotenv>=1.0.0      # Environment variables
+rich>=13.0.0              # Beautiful terminal output
+
+# System dependencies (install via apt/brew):
+# - ffmpeg: Required for audio processing
+#   Ubuntu/Debian: sudo apt install ffmpeg
+#   macOS: brew install ffmpeg

@@ -1,0 +1,5 @@
+# Voice Profiles Directory
+# Cloned voice profiles from YouTube are stored here
+# Each profile contains:
+#   - voice_sample.wav: The extracted audio sample
+#   - metadata.json: Source URL and profile info
